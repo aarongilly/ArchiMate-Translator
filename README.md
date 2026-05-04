@@ -4,9 +4,11 @@ A tool to translate ArchiMate models to plain English.
 I'm not sure how this should work yet, but I do have a general idea.
 
 ```mermaid
+flowchart TD
 a(ArchiMate Exchange Model.xml)
 b(archimate-translator.py)
 c(Plain Text Description.md)
+a-->b-->c
 ```
 
 # Why
